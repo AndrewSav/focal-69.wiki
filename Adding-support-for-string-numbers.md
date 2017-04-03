@@ -1,4 +1,4 @@
-There is a missing feature from Focal-69. It's not in the manual, but you can test it in the emulator.
+There was a missing feature from Focal-69. It's not in the manual, but you can test it in the emulator.
 Focal does not have string variables, but sometimes it might be advantageous to map string that is received by `ASK` statement to a number, so that it's possible to compare them.
 
 In order to allow code like this:
