@@ -32,7 +32,7 @@ Here we have 26E+2 = 2600
 
 The `ASK` statement does not require a string to start with 0 to be mapped to a number, this is always done automatically.
 
-This behaviour can be tested with PSP-8 simulator:
+This behaviour can be tested with PDP-8 simulator:
 
 - [PDP-8 Simulator](https://github.com/simh/simh)
 - [Focal-69 ROM for PDP-8](http://simh.trailing-edge.com/software.html)
